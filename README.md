@@ -2,6 +2,8 @@
 
 A premium, real-time currency conversion tool. Seamlessly and instantly calculates conversion values between various global currencies using live exchange rate data.
 
+`Documentation Update (2026): Added live deployment link -` https://udaybodana-dev.github.io/currency-converter/
+
 ---
 
 ## ✨ Features
